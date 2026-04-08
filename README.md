@@ -60,12 +60,13 @@ python3 -m venv .venv
 source .venv/bin/activate
 
 pip install -r requirements.txt
+```
 
-▶️ Run Locally
+## ▶️ Run Locally
 Option 1: ADK Web UI
 adk web
 
-☁️ Deploy to Google Cloud Run
+## ☁️ Deploy to Google Cloud Run
 gcloud run deploy vaakeel-ai \
 --source. \
 --region asia-south1 \
@@ -74,13 +75,21 @@ gcloud run deploy vaakeel-ai \
 --service-account=$SERVICE_ACCOUNT \
 --set-env-vars GOOGLE_CLOUD_PROJECT=$PROJECT_ID,MODEL=gemini-1.5-flash
 
-#📌 Usage
-#Start the application
-#Open the provided URL
-#Enter your legal issue
-#Get:
-#Extracted facts
-#Legal advice
-#Case tracking
+## 📌 Usage
+Start the application
+Open the provided URL
+Enter your legal issue
+Get:
+Extracted facts
+Legal advice
+Case tracking
 
-{"error": "Fail to load 'vaakeel_ai' module. cannot import name 'agent' from partially initialized module 'vaakeel_ai' (most likely due to a circular import) (/app/agents/vaakeel_ai/__init__.py)"}
+
+##🧩 Future Improvements
+📄 PDF document upload & OCR
+💬 Chat API endpoint (/chat)
+🌐 Frontend UI (React / Web)
+📱 WhatsApp/Telegram integration
+🔐 User authentication system
+
+
